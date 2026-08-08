@@ -1,5 +1,5 @@
 # Ask AgPulse
-
+I built it in ruby in v1 but switched to python later
 Ask AgPulse is an offline, evidence-based conversational commodity analyst.
 
 It is not a search engine and not conventional RAG. Retrieval gathers local AgPulse evidence;
