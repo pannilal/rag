@@ -1,0 +1,176 @@
+2026-06-23 13:42:35,842 | ERROR | commodity_rag | app:197 | Analysis failed.
+Traceback (most recent call last):
+  File "E:\AgPulse Analytica\codebase_v2\commodity_rag\app.py", line 106, in main
+    result = pipeline.answer(
+             ^^^^^^^^^^^^^^^^
+  File "E:\AgPulse Analytica\codebase_v2\commodity_rag\rag\pipeline.py", line 63, in answer
+    sources = self.retriever.retrieve(question, commodity=selected_commodity, top_k=top_k or 5)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AgPulse Analytica\codebase_v2\commodity_rag\rag\retriever.py", line 46, in retrieve
+    semantic_results = self.store.query(embedding, top_k=requested_k, commodity=commodity)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\AgPulse Analytica\codebase_v2\commodity_rag\vectorstore\chroma_store.py", line 56, in query
+    result = self.collection.query(**query_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navin\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\models\Collection.py", line 265, in query
+    query_results = self._client._query(
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Navin\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\rust.py", line 582, in _query
+    rust_response = self.bindings.query(
+                    ^^^^^^^^^^^^^^^^^^^^
+chromadb.errors.InvalidArgumentError: Collection expecting embedding with dimension of 384, got 1024
+2026-06-23 17:59:18,388 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 1.
+2026-06-23 17:59:18,405 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 2.
+2026-06-23 17:59:18,407 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 3.
+2026-06-23 17:59:18,489 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 4.
+2026-06-23 17:59:18,526 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 5.
+2026-06-23 17:59:18,526 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 6.
+2026-06-23 17:59:18,578 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 7.
+2026-06-23 17:59:18,578 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 8.
+2026-06-23 17:59:18,660 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 9.
+2026-06-23 17:59:18,743 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 10.
+2026-06-23 17:59:18,838 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 11.
+2026-06-23 17:59:18,919 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 12.
+2026-06-23 17:59:18,993 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 13.
+2026-06-23 17:59:19,070 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 14.
+2026-06-23 17:59:19,142 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 15.
+2026-06-23 17:59:19,238 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 16.
+2026-06-23 17:59:19,325 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 17.
+2026-06-23 17:59:19,412 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 18.
+2026-06-23 17:59:19,490 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 19.
+2026-06-23 17:59:19,507 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 20.
+2026-06-23 17:59:19,524 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 21.
+2026-06-23 17:59:19,524 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 22.
+2026-06-23 17:59:19,538 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 23.
+2026-06-23 17:59:19,538 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 24.
+2026-06-23 17:59:19,617 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 25.
+2026-06-23 17:59:19,688 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 26.
+2026-06-23 17:59:19,788 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 27.
+2026-06-23 17:59:19,865 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 28.
+2026-06-23 17:59:19,962 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 29.
+2026-06-23 17:59:20,060 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 30.
+2026-06-23 17:59:20,136 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 31.
+2026-06-23 17:59:20,217 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 32.
+2026-06-23 17:59:20,282 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 33.
+2026-06-23 17:59:20,381 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 34.
+2026-06-23 17:59:20,470 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 35.
+2026-06-23 17:59:20,557 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 36.
+2026-06-23 17:59:20,635 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 37.
+2026-06-23 17:59:20,704 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 38.
+2026-06-23 17:59:20,774 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 39.
+2026-06-23 17:59:20,843 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 40.
+2026-06-23 17:59:20,926 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 41.
+2026-06-23 17:59:21,006 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 42.
+2026-06-23 17:59:21,096 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 43.
+2026-06-23 17:59:21,172 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 44.
+2026-06-23 17:59:21,242 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 45.
+2026-06-23 17:59:21,325 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 46.
+2026-06-23 17:59:21,414 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 47.
+2026-06-23 17:59:21,520 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 48.
+2026-06-23 17:59:21,594 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 49.
+2026-06-23 17:59:21,689 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 50.
+2026-06-23 17:59:21,700 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 51.
+2026-06-23 17:59:21,700 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 52.
+2026-06-23 17:59:21,700 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 53.
+2026-06-23 17:59:21,704 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 54.
+2026-06-23 17:59:21,788 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 55.
+2026-06-23 17:59:21,882 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 56.
+2026-06-23 17:59:21,970 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 57.
+2026-06-23 17:59:22,059 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 58.
+2026-06-23 17:59:22,118 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 59.
+2026-06-23 17:59:22,193 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 60.
+2026-06-23 17:59:22,270 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 61.
+2026-06-23 17:59:22,384 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 62.
+2026-06-23 17:59:22,461 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 63.
+2026-06-23 17:59:22,523 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 64.
+2026-06-23 17:59:22,577 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 65.
+2026-06-23 17:59:22,645 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 66.
+2026-06-23 17:59:22,682 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 67.
+2026-06-23 17:59:22,688 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 68.
+2026-06-23 17:59:22,710 | WARNING | commodity_rag | pdf_loader:52 | Skipping scanned/empty page without OCR: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 69.
+2026-06-23 20:14:52,600 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 1.
+2026-06-23 20:14:52,601 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 2.
+2026-06-23 20:14:52,663 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 2.
+2026-06-23 20:14:52,664 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 2.
+2026-06-23 20:14:52,666 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 3.
+2026-06-23 20:14:52,735 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 4.
+2026-06-23 20:14:52,766 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 5.
+2026-06-23 20:14:52,767 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 6.
+2026-06-23 20:14:52,814 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 6.
+2026-06-23 20:14:52,814 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 6.
+2026-06-23 20:14:52,856 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 7.
+2026-06-23 20:14:52,857 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 8.
+2026-06-23 20:14:52,904 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 8.
+2026-06-23 20:14:52,905 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 8.
+2026-06-23 20:14:53,029 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 9.
+2026-06-23 20:14:53,104 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 10.
+2026-06-23 20:14:53,182 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 11.
+2026-06-23 20:14:53,273 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 12.
+2026-06-23 20:14:53,360 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 13.
+2026-06-23 20:14:53,439 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 14.
+2026-06-23 20:14:53,542 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 15.
+2026-06-23 20:14:53,678 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 16.
+2026-06-23 20:14:53,794 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 17.
+2026-06-23 20:14:53,911 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 18.
+2026-06-23 20:14:54,040 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 19.
+2026-06-23 20:14:54,076 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 20.
+2026-06-23 20:14:54,123 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 21.
+2026-06-23 20:14:54,125 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 22.
+2026-06-23 20:14:54,170 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 22.
+2026-06-23 20:14:54,171 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 22.
+2026-06-23 20:14:54,174 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 23.
+2026-06-23 20:14:54,174 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 24.
+2026-06-23 20:14:54,230 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 24.
+2026-06-23 20:14:54,231 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 24.
+2026-06-23 20:14:54,329 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 25.
+2026-06-23 20:14:54,454 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 26.
+2026-06-23 20:14:54,552 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 27.
+2026-06-23 20:14:54,653 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 28.
+2026-06-23 20:14:54,786 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 29.
+2026-06-23 20:14:54,913 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 30.
+2026-06-23 20:14:55,038 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 31.
+2026-06-23 20:14:55,149 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 32.
+2026-06-23 20:14:55,247 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 33.
+2026-06-23 20:14:55,378 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 34.
+2026-06-23 20:14:55,514 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 35.
+2026-06-23 20:14:55,609 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 36.
+2026-06-23 20:14:55,738 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 37.
+2026-06-23 20:14:55,836 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 38.
+2026-06-23 20:14:55,956 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 39.
+2026-06-23 20:14:56,025 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 40.
+2026-06-23 20:14:56,142 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 41.
+2026-06-23 20:14:56,269 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 42.
+2026-06-23 20:14:56,380 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 43.
+2026-06-23 20:14:56,509 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 44.
+2026-06-23 20:14:56,623 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 45.
+2026-06-23 20:14:56,722 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 46.
+2026-06-23 20:14:56,859 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 47.
+2026-06-23 20:14:56,965 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 48.
+2026-06-23 20:14:57,085 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 49.
+2026-06-23 20:14:57,211 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 50.
+2026-06-23 20:14:57,220 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 51.
+2026-06-23 20:14:57,221 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 52.
+2026-06-23 20:14:57,274 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 52.
+2026-06-23 20:14:57,275 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 52.
+2026-06-23 20:14:57,316 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 53.
+2026-06-23 20:14:57,317 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 54.
+2026-06-23 20:14:57,362 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 54.
+2026-06-23 20:14:57,363 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 54.
+2026-06-23 20:14:57,484 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 55.
+2026-06-23 20:14:57,609 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 56.
+2026-06-23 20:14:57,758 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 57.
+2026-06-23 20:14:57,868 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 58.
+2026-06-23 20:14:57,999 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 59.
+2026-06-23 20:14:58,101 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 60.
+2026-06-23 20:14:58,205 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 61.
+2026-06-23 20:14:58,350 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 62.
+2026-06-23 20:14:58,470 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 63.
+2026-06-23 20:14:58,560 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 64.
+2026-06-23 20:14:58,666 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 65.
+2026-06-23 20:14:58,762 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 66.
+2026-06-23 20:14:58,795 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 67.
+2026-06-23 20:14:58,796 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 68.
+2026-06-23 20:14:58,843 | WARNING | commodity_rag | pdf_loader:117 | PyTesseract/Pillow not installed; OCR unavailable for research paper 1.pdf page 68.
+2026-06-23 20:14:58,844 | WARNING | commodity_rag | pdf_loader:74 | Skipping scanned/empty page: E:\AgPulse Analytica\codebase_v2\commodity_rag\Dataset\reports\research paper 1.pdf page 68.
+2026-06-23 20:14:58,877 | INFO | commodity_rag | pdf_loader:65 | Loaded OCR cached text for research paper 1.pdf page 69.
+2026-06-23 20:15:19,118 | WARNING | commodity_rag | ollama_client:32 | Refusing non-local Ollama URL: https://example.com/v1
